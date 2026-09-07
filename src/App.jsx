@@ -12,13 +12,12 @@ import Footer from './components/Footer';
 import { PRODUCTS_DATA, ARTISANS_DATA, DEMO_ORDERS } from './data/mockData';
 
 export default function App() {
-  const [currentView, setCurrentView] = useState('marketplace'); // 'marketplace' or 'dashboard'
+  const [currentView, setCurrentView] = useState('marketplace');
   const [products, setProducts] = useState(PRODUCTS_DATA);
   const [artisans, setArtisans] = useState(ARTISANS_DATA);
   const [orders, setOrders] = useState(DEMO_ORDERS);
   const [searchQuery, setSearchQuery] = useState('');
 
-  // Modals state
   const [isAICatalogOpen, setIsAICatalogOpen] = useState(false);
   const [isDeckOpen, setIsDeckOpen] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState(null);
@@ -34,8 +33,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#090D16] text-slate-100">
-      {/* Navigation */}
+    <div className="min-h-screen flex flex-col bg-[#0F0C09] text-[#E8DFD3]">
       <Navbar
         currentView={currentView}
         setCurrentView={setCurrentView}
@@ -45,7 +43,6 @@ export default function App() {
         setSearchQuery={setSearchQuery}
       />
 
-      {/* Main Content Area */}
       <main className="flex-1">
         {currentView === 'marketplace' ? (
           <>
@@ -81,7 +78,6 @@ export default function App() {
         )}
       </main>
 
-      {/* Modals */}
       <AICatalogGenerator
         isOpen={isAICatalogOpen}
         onClose={() => setIsAICatalogOpen(false)}
@@ -111,7 +107,6 @@ export default function App() {
         onClose={() => setIsDeckOpen(false)}
       />
 
-      {/* Footer */}
       <Footer onOpenDeck={() => setIsDeckOpen(true)} />
     </div>
   );

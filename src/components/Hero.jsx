@@ -1,76 +1,79 @@
 import React from 'react';
-import { Sparkles, ArrowRight, ShieldCheck, Zap, Layers, TrendingUp, Search } from 'lucide-react';
+import { Sparkles, ArrowRight, ShieldCheck, Flame, Compass, Search, Award } from 'lucide-react';
 import { HACKATHON_INFO } from '../data/mockData';
 
 export default function Hero({ onExplore, onOpenAICatalog, onOpenDeck, setSearchQuery }) {
   const trendingSearches = [
-    "Dhokra Lost-Wax Art",
-    "Jaipur Blue Pottery",
-    "Pure Cashmere Pashmina",
-    "Mysore Rosewood",
-    "Bidriware Silver"
+    "Dhokra Lost-Wax Casting",
+    "Jaipur Egyptian Glaze",
+    "Pashmina Sozni Embroidery",
+    "Mysuru Rosewood Marquetry",
+    "Bahmani Bidri Silver Inlay"
   ];
 
   return (
-    <section className="relative overflow-hidden pt-8 pb-16 md:pt-16 md:pb-24 border-b border-white/5">
-      {/* Background Decorative Glows */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-96 bg-gradient-to-b from-amber-600/15 via-orange-600/5 to-transparent blur-3xl pointer-events-none -z-10" />
-      <div className="absolute top-1/4 right-5 w-72 h-72 bg-amber-500/10 rounded-full blur-3xl pointer-events-none -z-10" />
-      <div className="absolute bottom-10 left-5 w-80 h-80 bg-teal-500/10 rounded-full blur-3xl pointer-events-none -z-10" />
+    <section className="relative overflow-hidden pt-8 pb-16 md:pt-14 md:pb-22 border-b-2 border-[#382C1E]">
+      {/* Antique Warm Vignette Glows */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-6xl h-96 bg-gradient-to-b from-[#C99A45]/10 via-[#BC5434]/5 to-transparent blur-3xl pointer-events-none -z-10" />
 
       <div className="container mx-auto px-4">
-        {/* Pitch Badge */}
+        {/* Stamped Archival Proclamation Badge */}
         <div className="flex justify-center mb-6">
           <div 
             onClick={onOpenDeck}
-            className="cursor-pointer inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/90 border border-amber-500/30 hover:border-amber-400 text-xs text-amber-300 shadow-lg shadow-amber-500/10 transition group"
+            className="cursor-pointer inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#18130E] border-2 border-[#5C452C] hover:border-[#C99A45] text-xs text-[#E0CDB2] shadow-xl transition group"
           >
-            <span className="flex h-2 w-2 relative">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+            <span className="w-2 h-2 rounded-full bg-[#BC5434] shadow-[0_0_8px_#BC5434]" />
+            <span className="font-mono uppercase tracking-widest text-[11px] font-bold text-[#DDB158]">
+              {HACKATHON_INFO.eventName}
             </span>
-            <span className="font-semibold">{HACKATHON_INFO.eventName}</span>
-            <span className="text-slate-500">•</span>
-            <span className="text-slate-300 group-hover:text-white transition">By {HACKATHON_INFO.teamName}</span>
-            <ArrowRight className="w-3.5 h-3.5 text-amber-400 group-hover:translate-x-1 transition-transform" />
+            <span className="text-[#5C452C]">•</span>
+            <span className="font-serif tracking-wide group-hover:text-white transition">
+              By {HACKATHON_INFO.teamName} (Open Innovation)
+            </span>
+            <ArrowRight className="w-3.5 h-3.5 text-[#DDB158] group-hover:translate-x-1 transition-transform" />
           </div>
         </div>
 
-        {/* Main Headline */}
-        <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-extrabold tracking-tight text-white leading-[1.15]">
-            Bridging India's Master Artisans with <br className="hidden sm:inline" />
-            <span className="gold-gradient-text">AI-Powered Commerce</span>
+        {/* Grand Heritage Headline */}
+        <div className="max-w-4xl mx-auto text-center space-y-4">
+          <div className="inline-block text-xs font-mono uppercase tracking-[0.25em] text-[#BC5434] font-bold">
+            ~ HEREDITARY CRAFTSMANSHIP OF BHARAT ~
+          </div>
+
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif font-black tracking-tight text-[#F7EFE1] leading-[1.18] drop-shadow-md">
+            The Master Artisan's Ledger <br className="hidden sm:inline" />
+            <span className="antique-gold-text">Forged With Sovereign AI</span>
           </h1>
 
-          <p className="mt-6 text-base sm:text-lg md:text-xl text-slate-300 max-w-2xl mx-auto font-light leading-relaxed">
-            Karigar digitizes not just listings, but the <strong className="text-amber-300 font-semibold">entire business behind the skill</strong>. Turn a photo into a nationwide digital storefront in under 60 seconds.
+          <p className="mt-4 text-base sm:text-lg text-[#C8B8A0] max-w-2xl mx-auto font-serif leading-relaxed">
+            Karigar does not merely digitize a listing — it <strong className="text-[#DDB158] font-bold">digitizes the master workshop behind the craft</strong>. Transform a single photograph into an authentic nationwide storefront in under sixty seconds.
           </p>
 
-          {/* CTAs */}
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+          {/* Rugged Action Buttons */}
+          <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
             <button
               onClick={onOpenAICatalog}
-              className="flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-bold text-sm sm:text-base shadow-xl shadow-amber-500/25 transition transform active:scale-95"
+              className="flex items-center gap-2.5 px-6 py-3.5 rounded-lg bg-gradient-to-r from-[#C99A45] via-[#DDB158] to-[#9E732B] hover:brightness-110 text-[#120D08] font-serif font-black text-sm sm:text-base shadow-2xl shadow-black/80 border border-[#FFE7A8]/40 transition transform active:scale-95"
             >
-              <Sparkles className="w-5 h-5 fill-slate-950" />
-              <span>Try AI Instant Onboarding</span>
-              <span className="px-2 py-0.5 rounded bg-black/20 text-xs font-mono">&lt;60s</span>
+              <Flame className="w-5 h-5 fill-[#120D08]" />
+              <span>Launch AI Onboarding Forge</span>
+              <span className="px-2 py-0.5 rounded bg-black/25 text-[11px] font-mono font-bold text-[#FFF5DC]">&lt;60s</span>
             </button>
 
             <button
               onClick={onExplore}
-              className="flex items-center gap-2 px-6 py-3.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 text-slate-200 hover:text-white border border-slate-700/80 font-semibold text-sm sm:text-base transition"
+              className="flex items-center gap-2 px-6 py-3.5 rounded-lg bg-[#1D160F] hover:bg-[#281F15] text-[#E0CDB2] hover:text-white border-2 border-[#4A3926] font-serif font-bold text-sm sm:text-base transition shadow-lg"
             >
-              <span>Explore Marketplace</span>
-              <ArrowRight className="w-4 h-4" />
+              <Compass className="w-4 h-4 text-[#C99A45]" />
+              <span>Browse Certified Guilds</span>
             </button>
           </div>
 
-          {/* Quick Search Tags */}
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-2 text-xs text-slate-400">
-            <span className="flex items-center gap-1 text-slate-500 font-medium">
-              <Search className="w-3 h-3" /> Trending Crafts:
+          {/* Weathered Search Tags */}
+          <div className="pt-4 flex flex-wrap items-center justify-center gap-2 text-xs">
+            <span className="text-[#8C7A65] font-serif flex items-center gap-1 mr-1">
+              <Search className="w-3.5 h-3.5 text-[#BC5434]" /> Venerated Trades:
             </span>
             {trendingSearches.map((tag, idx) => (
               <button
@@ -79,7 +82,7 @@ export default function Hero({ onExplore, onOpenAICatalog, onOpenDeck, setSearch
                   setSearchQuery(tag);
                   onExplore();
                 }}
-                className="px-2.5 py-1 rounded-lg bg-slate-800/60 hover:bg-slate-700/80 text-slate-300 hover:text-amber-300 border border-slate-700/50 transition"
+                className="px-2.5 py-1 rounded bg-[#1B140E] hover:bg-[#281D14] text-[#C4B394] hover:text-[#DDB158] border border-[#3E3020] transition font-sans text-xs"
               >
                 {tag}
               </button>
@@ -87,18 +90,21 @@ export default function Hero({ onExplore, onOpenAICatalog, onOpenDeck, setSearch
           </div>
         </div>
 
-        {/* Live Macro Market Stats Grid (From Pitch Deck Slide 7) */}
+        {/* 4 Engraved Antique Brass Stats Plaques (From Slide 7) */}
         <div className="mt-14 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
           {HACKATHON_INFO.marketStats.map((stat, i) => (
-            <div key={i} className="glass-card p-4 sm:p-5 rounded-2xl border border-white/5 relative overflow-hidden group hover:border-amber-500/30 transition">
-              <div className="text-2xl sm:text-3xl font-extrabold text-amber-400 font-mono tracking-tight">
+            <div 
+              key={i} 
+              className="brass-plaque rivet-corner p-4 sm:p-5 rounded-lg border-2 border-[#8C682A] relative text-center group hover:border-[#DDB158] transition"
+            >
+              <div className="text-2xl sm:text-3xl font-black font-mono text-[#F5E1B5] tracking-tight drop-shadow">
                 {stat.value}
               </div>
-              <div className="text-xs sm:text-sm font-semibold text-slate-200 mt-1">
+              <div className="text-xs sm:text-sm font-serif font-bold text-[#D9C4A6] mt-1">
                 {stat.label}
               </div>
-              <div className="text-[10px] text-slate-500 mt-1 flex items-center gap-1">
-                <span>Source:</span> {stat.source}
+              <div className="text-[10px] font-mono text-[#8C7A65] mt-1 tracking-wide">
+                Ref: {stat.source}
               </div>
             </div>
           ))}

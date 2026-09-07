@@ -4,62 +4,131 @@
 
 @layer base {
   body {
-    background-color: #090D16;
-    color: #F1F5F9;
+    background-color: #0F0C09;
+    color: #E8DFD3;
+    background-image: 
+      radial-gradient(circle at 50% 0%, rgba(201, 154, 69, 0.08) 0%, transparent 55%),
+      radial-gradient(circle at 100% 100%, rgba(188, 84, 52, 0.06) 0%, transparent 40%),
+      radial-gradient(circle at 0% 50%, rgba(62, 115, 102, 0.05) 0%, transparent 45%);
+    background-attachment: fixed;
   }
 }
 
-.glass-panel {
-  background: rgba(18, 24, 38, 0.82);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+.rugged-panel {
+  background: #15110C;
+  border: 2px solid #382C1E;
+  box-shadow: 
+    inset 0 1px 0 rgba(221, 177, 88, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.6),
+    0 12px 30px rgba(0, 0, 0, 0.6);
 }
 
-.glass-card {
-  background: rgba(22, 30, 49, 0.72);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+.rugged-card {
+  background: #1C1610;
+  border: 1px solid #3A2E20;
+  box-shadow: 
+    inset 0 1px 0 rgba(221, 177, 88, 0.1),
+    0 8px 24px rgba(0, 0, 0, 0.5);
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-.glass-card-hover {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+.rugged-card:hover {
+  transform: translateY(-3px);
+  border-color: #C99A45;
+  box-shadow: 
+    inset 0 1px 0 rgba(221, 177, 88, 0.25),
+    0 16px 32px -4px rgba(201, 154, 69, 0.18),
+    0 6px 12px rgba(0, 0, 0, 0.7);
 }
 
-.glass-card-hover:hover {
-  transform: translateY(-4px);
-  border-color: rgba(245, 158, 11, 0.45);
-  box-shadow: 0 16px 32px -8px rgba(245, 158, 11, 0.2);
+.rivet-corner::before,
+.rivet-corner::after {
+  content: '';
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: #C99A45;
+  border-radius: 50%;
+  box-shadow: inset 1px 1px 1px #FFF, 1px 1px 2px #000;
+}
+.rivet-corner::before { top: 6px; left: 6px; }
+.rivet-corner::after { top: 6px; right: 6px; }
+
+.parchment-sheet {
+  background: #EFE6D3;
+  color: #1A150F;
+  border: 1px solid #C4B394;
+  box-shadow: 
+    inset 0 0 40px rgba(168, 137, 95, 0.25),
+    0 6px 18px rgba(0, 0, 0, 0.4);
 }
 
-.gold-gradient-text {
-  background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 50%, #D97706 100%);
+.dark-parchment {
+  background: #1A1510;
+  color: #E8DFD3;
+  border: 1px dashed #4D3D2B;
+}
+
+.wax-seal {
+  background: radial-gradient(circle, #9E2B15 0%, #6E1A0A 100%);
+  border: 2px solid #C99A45;
+  box-shadow: 
+    0 0 0 1px #4A1005,
+    inset 0 2px 4px rgba(255, 255, 255, 0.3),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.6),
+    0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.brass-plaque {
+  background: linear-gradient(135deg, #2A2115 0%, #3D301E 50%, #221A10 100%);
+  border: 1px solid #C99A45;
+  box-shadow: 
+    inset 0 1px 0 rgba(221, 177, 88, 0.4),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.8),
+    0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.antique-gold-text {
+  background: linear-gradient(135deg, #F3E0B5 0%, #C99A45 50%, #8C682A 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.saffron-gradient-text {
-  background: linear-gradient(135deg, #FFA94D 0%, #FF6B00 50%, #E03131 100%);
+.terracotta-text {
+  background: linear-gradient(135deg, #E68565 0%, #BC5434 60%, #7C2D16 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.cyber-glow {
-  box-shadow: 0 0 25px rgba(245, 158, 11, 0.25);
+.woodcut-border {
+  border: 3px double #4A3A28;
+}
+
+.woodcut-border-gold {
+  border: 3px double #C99A45;
+}
+
+.ledger-dotted {
+  background-image: linear-gradient(to right, #4D3D2B 40%, rgba(255, 255, 255, 0) 0%);
+  background-position: bottom;
+  background-size: 8px 1px;
+  background-repeat: repeat-x;
 }
 
 ::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
+  width: 9px;
+  height: 9px;
 }
 ::-webkit-scrollbar-track {
-  background: #090D16;
+  background: #0F0C09;
+  border-left: 1px solid #292015;
 }
 ::-webkit-scrollbar-thumb {
-  background: #25334D;
-  border-radius: 4px;
+  background: #3A2E20;
+  border: 1px solid #5C4A37;
+  border-radius: 2px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #D97706;
+  background: #C99A45;
 }

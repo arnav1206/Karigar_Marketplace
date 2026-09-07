@@ -2,7 +2,8 @@ export const ARTISANS_DATA = [
   {
     id: "art-1",
     name: "Master Rameshwar Bastia",
-    craft: "Dhokra Lost-Wax Metal Casting",
+    guildTitle: "Grand Forgemaster • 4th Gen Lineage",
+    craft: "Dhokra Lost-Wax Bell Metal Casting",
     category: "Metalcraft",
     location: "Bastar, Chhattisgarh",
     rating: 4.95,
@@ -12,8 +13,8 @@ export const ARTISANS_DATA = [
     experience: "32 Years",
     avatar: "https://images.unsplash.com/photo-1544717305-2782549b5136?w=400&auto=format&fit=crop&q=80",
     cover: "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&auto=format&fit=crop&q=80",
-    bio: "4th generation traditional Dhokra craftsman using the 4,000-year-old lost-wax casting technique. Certified Master Trainer under PM Vishwakarma Scheme.",
-    specialties: ["Tribal Bell Metal Sculptures", "Brass Dancing Figures", "Custom Architectural Panels"],
+    bio: "Hereditary Bastar metal artisan continuing the 4,000-year Harappan lost-wax casting lineage. Certified Master Trainer under PM Vishwakarma Scheme.",
+    specialties: ["Tribal Bell Metal Sculptures", "Ancestral Oil Lamps", "Architectural Relief Panels"],
     ordersCompleted: 480,
     activeSince: "2021",
     acceptsCustomOrders: true,
@@ -22,6 +23,7 @@ export const ARTISANS_DATA = [
   {
     id: "art-2",
     name: "Usha Devi & Sunita Rathore",
+    guildTitle: "Royal Jaipur Glaziers Collective",
     craft: "Jaipur Traditional Blue Pottery",
     category: "Pottery & Ceramics",
     location: "Kot Jewar, Jaipur, Rajasthan",
@@ -32,7 +34,7 @@ export const ARTISANS_DATA = [
     experience: "24 Years",
     avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80",
     cover: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=800&auto=format&fit=crop&q=80",
-    bio: "Women artisan collective pioneering non-clay Egyptian blue glaze pottery. Each piece is fired once with hand-painted Persian motifs.",
+    bio: "Pioneering non-clay Egyptian blue glaze pottery crafted from quartz stone, cullet glass, and fuller's earth with hand-brushed Persian arabesques.",
     specialties: ["Royal Cobalt Planters", "Dinnerware Sets", "Hand-painted Mosaic Wall Tiles"],
     ordersCompleted: 890,
     activeSince: "2020",
@@ -41,7 +43,8 @@ export const ARTISANS_DATA = [
   },
   {
     id: "art-3",
-    name: "Bashir Ahmed Mir",
+    name: "Ustad Bashir Ahmed Mir",
+    guildTitle: "Kashmir Imperial Cashmere Guild",
     craft: "Pashmina & Sozni Needle Embroidery",
     category: "Handlooms & Textiles",
     location: "Srinagar, Jammu & Kashmir",
@@ -52,8 +55,8 @@ export const ARTISANS_DATA = [
     experience: "40 Years",
     avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&auto=format&fit=crop&q=80",
     cover: "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=800&auto=format&fit=crop&q=80",
-    bio: "State Award winner weaver specializing in 100% pure Changthangi cashmere woven on traditional wooden handlooms with microscopic needle embroidery.",
-    specialties: ["Jama Stoles", "Kani Weave Shawls", "Custom Royal Bridal Wraps"],
+    bio: "State Award winner weaver specializing in 100% pure Changthangi mountain cashmere handspun on charkhas and ornamented with microscopic needle embroidery.",
+    specialties: ["Jama Stoles", "Kani Weave Shawls", "Royal Bridal Wraps"],
     ordersCompleted: 310,
     activeSince: "2022",
     acceptsCustomOrders: true,
@@ -62,6 +65,7 @@ export const ARTISANS_DATA = [
   {
     id: "art-4",
     name: "K. Gurumurthy Acharya",
+    guildTitle: "Mysuru Royal Woodturners Guild",
     craft: "Rosewood Inlay & Sandalwood Carving",
     category: "Woodcraft",
     location: "Mysuru, Karnataka",
@@ -72,7 +76,7 @@ export const ARTISANS_DATA = [
     experience: "28 Years",
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80",
     cover: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&auto=format&fit=crop&q=80",
-    bio: "Preserving Mysore heritage woodworking with zero synthetic dyes. Handcrafted architectural temple doors, bespoke chess sets and heritage furniture.",
+    bio: "Preserving Mysore heritage woodworking with zero synthetic stains. Handcrafted architectural mandirs, bespoke chessboards and marquetry chests.",
     specialties: ["Heritage Door Jams", "Intricate Wood Mandirs", "Elephant Inlay Accent Tables"],
     ordersCompleted: 260,
     activeSince: "2021",
@@ -82,6 +86,7 @@ export const ARTISANS_DATA = [
   {
     id: "art-5",
     name: "Mohammad Shahabuddin",
+    guildTitle: "Bahmani Bidri Metallurgical Guild",
     craft: "Bidriware Silver Inlay on Zinc-Copper",
     category: "Metalcraft",
     location: "Bidar, Karnataka",
@@ -92,7 +97,7 @@ export const ARTISANS_DATA = [
     experience: "19 Years",
     avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&q=80",
     cover: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&auto=format&fit=crop&q=80",
-    bio: "Unique 14th century Bahmani dynasty metallurgical craft. Blackened alloy inlaid with pure 99.9% fine silver wire patterns.",
+    bio: "Unique 14th century Bahmani dynasty metallurgical craft. Blackened antique alloy inlaid with pure 99.9% silver wire filigree.",
     specialties: ["Aftaba Water Vessels", "Contemporary Silver Inlay Coasters", "Hookah Bases"],
     ordersCompleted: 195,
     activeSince: "2023",
@@ -102,6 +107,7 @@ export const ARTISANS_DATA = [
   {
     id: "art-6",
     name: "Smt. Manisha Jha",
+    guildTitle: "Mithila Natural Pigment Guild",
     craft: "Madhubani Folk Painting (Kachni & Bharni)",
     category: "Tribal & Folk Art",
     location: "Madhubani, Bihar",
@@ -112,8 +118,8 @@ export const ARTISANS_DATA = [
     experience: "22 Years",
     avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80",
     cover: "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?w=800&auto=format&fit=crop&q=80",
-    bio: "Mithila art painted using handmade bamboo twigs and natural mineral pigments (soot, turmeric, marigold petals, indigo).",
-    specialties: ["Tree of Life Large Canvas", "Sun & Moon Celestial Panels", "Hand-painted Silk Sarees"],
+    bio: "Traditional Mithila folklore depicted using cowdung-treated khadi paper, bamboo twigs, and botanical dyes derived from lampblack, turmeric, and indigo.",
+    specialties: ["Tree of Life Canvas", "Sun & Moon Celestial Panels", "Hand-painted Silk Sarees"],
     ordersCompleted: 640,
     activeSince: "2021",
     acceptsCustomOrders: true,
@@ -124,9 +130,9 @@ export const ARTISANS_DATA = [
 export const PRODUCTS_DATA = [
   {
     id: "prod-1",
-    title: "Hand-Cast Brass Bastar Tribal Musicians Quintet",
+    title: "Hand-Cast Bastar Bell Metal Tribal Musicians Quintet",
     artisanId: "art-1",
-    artisanName: "Rameshwar Bastia",
+    artisanName: "Master Rameshwar Bastia",
     location: "Bastar, Chhattisgarh",
     category: "Metalcraft",
     price: 4850,
@@ -135,15 +141,16 @@ export const PRODUCTS_DATA = [
     reviewsCount: 54,
     leadTimeDays: 4,
     isCustomizable: true,
-    badge: "Bestseller",
+    badge: "Heritage Masterpiece",
+    guildStamp: "BASTAR GUILD • 1928",
     images: [
       "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&auto=format&fit=crop&q=80",
       "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&auto=format&fit=crop&q=80"
     ],
-    materials: "Recycled Bell Metal Brass, Natural Beeswax, Clay core",
-    dimensions: "18 cm (H) x 8 cm (W) per figurine",
+    materials: "Reclaimed Bell Metal Brass, Wild Beeswax, River Bed Alluvial Clay",
+    dimensions: "18 cm (H) x 8 cm (W) per sculpture",
     weight: "2.4 kg (Set of 5)",
-    provenance: "Made in Bastar using beeswax cords pressed into earthen moulds. Fired once, breaking the mould so every sculpture is strictly one-of-a-kind.",
+    provenance: "Cast using handmade beeswax strings wrapped around clay cores. Fired once in open pit kilns, shattering the clay mould so each piece is strictly non-replicable.",
     aiGeneratedMetadata: {
       generatedInSeconds: 42,
       confidenceScore: "99.4%",
@@ -152,7 +159,7 @@ export const PRODUCTS_DATA = [
   },
   {
     id: "prod-2",
-    title: "Handmade Jaipur Cobalt & Turquoise Ceramic Amphora Vase",
+    title: "Jaipur Cobalt & Turquoise Ceramic Amphora Urn",
     artisanId: "art-2",
     artisanName: "Usha Devi & Sunita Rathore",
     location: "Kot Jewar, Jaipur",
@@ -164,14 +171,15 @@ export const PRODUCTS_DATA = [
     leadTimeDays: 3,
     isCustomizable: true,
     badge: "GI Tag Certified",
+    guildStamp: "RAJASTHAN HANDICRAFTS #771",
     images: [
       "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=800&auto=format&fit=crop&q=80",
       "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=800&auto=format&fit=crop&q=80"
     ],
-    materials: "Quartz Stone Powder, Glass, Fuller Earth (Multani Mitti), Natural Oxide Glazes",
+    materials: "Crushed Quartzite Stone, Recycled Cullet Glass, Multani Clay, Copper Oxide Glazes",
     dimensions: "32 cm (H) x 16 cm (Dia)",
     weight: "1.6 kg",
-    provenance: "Crafted without regular potter clay. Infused with natural copper oxide for radiant turquoise and cobalt glazes.",
+    provenance: "Completely clay-free formulation derived from Mughal-Persian glaze traditions. Low-fired once at 800°C for luminous turquoise translucency.",
     aiGeneratedMetadata: {
       generatedInSeconds: 38,
       confidenceScore: "98.9%",
@@ -182,7 +190,7 @@ export const PRODUCTS_DATA = [
     id: "prod-3",
     title: "100% Pure Kashmir Cashmere Pashmina Stole with Hand Sozni Needlework",
     artisanId: "art-3",
-    artisanName: "Bashir Ahmed Mir",
+    artisanName: "Ustad Bashir Ahmed Mir",
     location: "Srinagar, J&K",
     category: "Handlooms & Textiles",
     price: 18500,
@@ -191,15 +199,16 @@ export const PRODUCTS_DATA = [
     reviewsCount: 42,
     leadTimeDays: 7,
     isCustomizable: true,
-    badge: "Heritage Masterpiece",
+    badge: "Imperial Weave",
+    guildStamp: "KASHMIR CRAFTS COUNCIL #092",
     images: [
       "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=800&auto=format&fit=crop&q=80",
       "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&auto=format&fit=crop&q=80"
     ],
-    materials: "100% Ladakhi Changthangi Cashmere Wool (12-14 microns), Organic Vegetable Dyes",
+    materials: "100% Ladakhi Changthangi Cashmere Wool (12-14 microns), Organic Walnut Shell Dyes",
     dimensions: "200 cm x 70 cm",
-    weight: "180 grams (Ultra featherweight)",
-    provenance: "Spun on traditional Charkha and hand-embroidered by artisan master over 180 hours of meticulous needlecraft.",
+    weight: "180 grams (Featherweight)",
+    provenance: "Hand-spun on wooden charkhas and stitched over 180 hours with microscopic needle embroidery identical on both sides.",
     aiGeneratedMetadata: {
       generatedInSeconds: 49,
       confidenceScore: "99.8%",
@@ -208,7 +217,7 @@ export const PRODUCTS_DATA = [
   },
   {
     id: "prod-4",
-    title: "Carved Teakwood & Rosewood Inlay Royal Heritage Chessboard",
+    title: "Carved Teak & Rosewood Inlay Royal Heritage Chessboard",
     artisanId: "art-4",
     artisanName: "K. Gurumurthy Acharya",
     location: "Mysuru, Karnataka",
@@ -219,15 +228,16 @@ export const PRODUCTS_DATA = [
     reviewsCount: 63,
     leadTimeDays: 5,
     isCustomizable: true,
-    badge: "Handcrafted Luxury",
+    badge: "Old Timber Carving",
+    guildStamp: "MYSURU WOOD GUILD #404",
     images: [
       "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?w=800&auto=format&fit=crop&q=80",
       "https://images.unsplash.com/photo-1586165368502-1bad197a6461?w=800&auto=format&fit=crop&q=80"
     ],
-    materials: "Sustainably Harvested Indian Rosewood (Sheesham), Teakwood, Brass Hinges",
+    materials: "Seasoned Indian Rosewood (Sheesham), Teak Heartwood, Hand-chiseled Brass Hinges",
     dimensions: "42 cm x 42 cm x 7 cm (Foldable with velvet interior)",
     weight: "3.2 kg",
-    provenance: "Each piece is hand turned on an old foot lathe, finished with natural beeswax oil without synthetic varnish.",
+    provenance: "Turned on foot-powered timber lathes and polished with natural beeswax oil without synthetic lacquer.",
     aiGeneratedMetadata: {
       generatedInSeconds: 35,
       confidenceScore: "99.1%",
@@ -236,7 +246,7 @@ export const PRODUCTS_DATA = [
   },
   {
     id: "prod-5",
-    title: "Bahmani Bidri Silver Inlay Peafowl Heritage Hookah & Decanter",
+    title: "Bahmani Bidri Silver Inlay Peafowl Heritage Decanter",
     artisanId: "art-5",
     artisanName: "Mohammad Shahabuddin",
     location: "Bidar, Karnataka",
@@ -247,15 +257,16 @@ export const PRODUCTS_DATA = [
     reviewsCount: 31,
     leadTimeDays: 6,
     isCustomizable: true,
-    badge: "Ancient Craft",
+    badge: "14th Cent. Tradition",
+    guildStamp: "BIDRI CRAFTSMEN GUILD",
     images: [
       "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&auto=format&fit=crop&q=80",
       "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&auto=format&fit=crop&q=80"
     ],
-    materials: "Zinc-Copper Alloy, 99.9% Pure Silver Sheet & Wire, Bidar Fort Soil patina",
+    materials: "Zinc-Copper Base Alloy, 99.9% Fine Pure Silver Wire, Ancient Bidar Fort Soil patina",
     dimensions: "28 cm (H) x 14 cm (W)",
     weight: "1.9 kg",
-    provenance: "Blackened using historic unexposed soil from Bidar Fort ruins containing high ammonium nitrate.",
+    provenance: "Blackened using soil containing ancient nitrates gathered from the unexposed interior ruins of 600-year-old Bidar Fort.",
     aiGeneratedMetadata: {
       generatedInSeconds: 44,
       confidenceScore: "98.7%",
@@ -266,7 +277,7 @@ export const PRODUCTS_DATA = [
     id: "prod-6",
     title: "Traditional Madhubani 'Matsya & Kalpavriksha' Natural Dye Canvas",
     artisanId: "art-6",
-    artisanName: "Manisha Jha",
+    artisanName: "Smt. Manisha Jha",
     location: "Madhubani, Bihar",
     category: "Tribal & Folk Art",
     price: 5200,
@@ -276,14 +287,15 @@ export const PRODUCTS_DATA = [
     leadTimeDays: 4,
     isCustomizable: true,
     badge: "Original Artwork",
+    guildStamp: "MITHILA ARTISAN REGISTRY #102",
     images: [
       "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?w=800&auto=format&fit=crop&q=80",
       "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=800&auto=format&fit=crop&q=80"
     ],
-    materials: "Handmade Cowdung-treated Khadi Cloth Paper, Marigold, Turmeric, Lampblack Ink",
+    materials: "Handmade Cowdung-treated Khadi Rag Paper, Bamboo Twig Nibs, Marigold & Indigo Dyes",
     dimensions: "60 cm x 45 cm (Unframed Canvas)",
     weight: "350 grams",
-    provenance: "Depicting eternal vitality and abundance. Painted using nibs and bird feathers without pencil sketches.",
+    provenance: "Depicting primordial fertility and prosperity. Sketched freehand with bamboo sticks and lampblack soot.",
     aiGeneratedMetadata: {
       generatedInSeconds: 31,
       confidenceScore: "99.6%",
@@ -295,18 +307,18 @@ export const PRODUCTS_DATA = [
 export const PRESET_CRAFT_SAMPLES = [
   {
     id: "preset-1",
-    name: "Bastar Tribal Dhokra Lamp",
+    name: "Bastar Tribal Dhokra Diya",
     category: "Metalcraft",
     rawImage: "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&auto=format&fit=crop&q=80",
-    defaultSentence: "Peacock shaped bell metal oil lamp crafted with wax threads by hand in Bastar village.",
+    defaultSentence: "Peacock shaped bell metal oil lamp crafted with wax threads by hand in Bastar forest village.",
     aiGenerated: {
       title: "Hand-Poured Bastar Dhokra Bell-Metal Diya Lamp with Ancestral Mayura Motifs",
       category: "Metalcraft & Brassware",
       suggestedPrice: 2850,
       turnaroundDays: 3,
       materials: "Natural Beeswax, Scrap Brass/Bell Metal, Alluvial Bastar River Clay",
-      story: "Preserved for over four millennia, this piece breathes the rustic life of Bastar forests. The fluid lines are crafted by hand-twisting beeswax filaments before casting in fire.",
-      tags: ["#BastarArt", "#DhokraCraft", "#PMVishwakarma", "#AuthenticIndia", "#BrassHomeDecor"],
+      story: "Cast in the primeval forests of Bastar through four millennia of unwritten metallurgical lore. Shaped with hand-twisted beeswax cords before sacrificial furnace melting.",
+      tags: ["#BastarHeritage", "#LostWaxFoundry", "#PMVishwakarmaCertified", "#TribalBronze", "#SacredDiya"],
       dimensions: "15cm x 12cm",
       weight: "950g",
       confidence: "99.4%"
@@ -314,10 +326,10 @@ export const PRESET_CRAFT_SAMPLES = [
   },
   {
     id: "preset-2",
-    name: "Kashmiri Sozni Shawl",
+    name: "Kashmiri Sozni Pashmina",
     category: "Handlooms & Textiles",
     rawImage: "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=800&auto=format&fit=crop&q=80",
-    defaultSentence: "Soft handwoven pure cashmere wool shawl with fine paisley needle embroidery.",
+    defaultSentence: "Soft handwoven pure mountain cashmere wool shawl with fine paisley needle embroidery.",
     aiGenerated: {
       title: "Royal Srinagar Kashmiri Hand-Spun Cashmere Stole with Micro Sozni Jaal",
       category: "Handlooms & Luxury Textiles",
@@ -373,40 +385,40 @@ export const PRESET_CRAFT_SAMPLES = [
 
 export const DEMO_ORDERS = [
   {
-    id: "ORD-9411",
+    id: "REG-9411",
     customerName: "Dr. Ananya Sen",
     city: "Bengaluru, Karnataka",
     productTitle: "Custom Bastar Tribal Bell-Metal 6-Piece Orchestra",
     price: 8400,
-    status: "In Crafting",
+    status: "In Kiln & Foundry",
     date: "Today, 10:45 AM",
     deadline: "12 Sep 2026",
-    paymentStatus: "Secured in Escrow",
-    customSpecs: "Extra antique bronze patina, 22cm height, engraved initials 'A&S' at the base."
+    paymentStatus: "Locked in Escrow Vault",
+    customSpecs: "Aged verdigris bronze patina, 22cm height, engraved initials 'A&S' at the base."
   },
   {
-    id: "ORD-9390",
+    id: "REG-9390",
     customerName: "Vikramaditya Roy",
     city: "South Delhi",
     productTitle: "Jaipur Blue Pottery Mosaic Dining Tiles (Set of 24)",
     price: 14200,
-    status: "Ready for Dispatch",
+    status: "Ready at Workshop",
     date: "Yesterday",
     deadline: "09 Sep 2026",
-    paymentStatus: "Secured in Escrow",
+    paymentStatus: "Locked in Escrow Vault",
     customSpecs: "Cobalt and saffron dual tone, food-safe high gloss seal."
   },
   {
-    id: "ORD-9355",
+    id: "REG-9355",
     customerName: "Meera Krishnan",
     city: "Chennai, Tamil Nadu",
     productTitle: "Hand-Embroidered Pashmina Jamawar Wrap",
     price: 26000,
-    status: "Delivered",
+    status: "Dispatched via Guild",
     date: "03 Sep 2026",
     deadline: "07 Sep 2026",
     paymentStatus: "Paid to Bank (UPI Instant)",
-    customSpecs: "Deep royal maroon background, bespoke gift box packaging."
+    customSpecs: "Deep royal maroon background, bespoke handcrafted wooden gift box."
   }
 ];
 
@@ -415,6 +427,7 @@ export const HACKATHON_INFO = {
   teamName: "Team Obsidians",
   projectTitle: "KARIGAR - AI-powered marketplace for skilled professionals",
   track: "Open Innovation",
+  motto: "Where Ancient Skill Meets Modern Opportunity",
   teamMembers: [
     {
       name: "Arpita Ghatge",
