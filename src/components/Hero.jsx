@@ -1,6 +1,6 @@
 import React from 'react';
 import { Sparkles, ArrowRight, ShieldCheck, Flame, Compass, Search, Award } from 'lucide-react';
-import { HACKATHON_INFO } from '../data/mockData';
+import { PLATFORM_INFO } from '../data/mockData';
 
 export default function Hero({ onExplore, onOpenAICatalog, onOpenDeck, setSearchQuery }) {
   const trendingSearches = [
@@ -25,11 +25,11 @@ export default function Hero({ onExplore, onOpenAICatalog, onOpenDeck, setSearch
           >
             <span className="w-2 h-2 rounded-full bg-[#BC5434] shadow-[0_0_8px_#BC5434]" />
             <span className="font-mono uppercase tracking-widest text-[11px] font-bold text-[#DDB158]">
-              {HACKATHON_INFO.eventName}
+              SOVEREIGN AI COMMERCE
             </span>
             <span className="text-[#5C452C]">•</span>
             <span className="font-serif tracking-wide group-hover:text-white transition">
-              By {HACKATHON_INFO.teamName} (Open Innovation)
+              Direct-to-Patron Artisan Registry
             </span>
             <ArrowRight className="w-3.5 h-3.5 text-[#DDB158] group-hover:translate-x-1 transition-transform" />
           </div>
@@ -90,9 +90,9 @@ export default function Hero({ onExplore, onOpenAICatalog, onOpenDeck, setSearch
           </div>
         </div>
 
-        {/* 4 Engraved Antique Brass Stats Plaques (From Slide 7) */}
+        {/* 4 Engraved Antique Brass Stats Plaques */}
         <div className="mt-14 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
-          {HACKATHON_INFO.marketStats.map((stat, i) => (
+          {PLATFORM_INFO.marketStats.map((stat, i) => (
             <div 
               key={i} 
               className="brass-plaque rivet-corner p-4 sm:p-5 rounded-lg border-2 border-[#8C682A] relative text-center group hover:border-[#DDB158] transition"

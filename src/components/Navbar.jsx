@@ -26,7 +26,7 @@ export default function Navbar({
             onClick={onOpenDeck}
             className="flex items-center gap-1 text-[#DDB158] hover:text-[#FFF5DC] font-serif font-bold text-xs tracking-wider transition group"
           >
-            <span>Team Obsidians • Hack Summit 7.0 Dossier</span>
+            <span>Platform Overview & Dossier</span>
             <ChevronRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
           </button>
         </div>
@@ -115,7 +115,7 @@ export default function Navbar({
           {/* Pitch Deck Archival Dossier */}
           <button
             onClick={onOpenDeck}
-            title="Inspect Hack Summit 7.0 Dossier"
+            title="Inspect Platform Dossier"
             className="p-2 rounded-lg bg-[#221B14] hover:bg-[#2F241A] text-[#DDB158] border border-[#4A3926] transition"
           >
             <Scroll className="w-4 h-4" />

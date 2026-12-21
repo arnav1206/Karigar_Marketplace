@@ -422,38 +422,9 @@ export const DEMO_ORDERS = [
   }
 ];
 
-export const HACKATHON_INFO = {
-  eventName: "HACK SUMMIT 7.0 (Aaruush '26 - SRM)",
-  teamName: "Team Obsidians",
+export const PLATFORM_INFO = {
   projectTitle: "KARIGAR - AI-powered marketplace for skilled professionals",
-  track: "Open Innovation",
   motto: "Where Ancient Skill Meets Modern Opportunity",
-  teamMembers: [
-    {
-      name: "Arpita Ghatge",
-      role: "Team Lead",
-      focus: "Product Vision • Strategy • Execution",
-      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&auto=format&fit=crop&q=80"
-    },
-    {
-      name: "Iha Srivastava",
-      role: "Engineering / Product / Design",
-      focus: "Platform Architecture • APIs • Data Pipelines",
-      avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&auto=format&fit=crop&q=80"
-    },
-    {
-      name: "Akshaya Kumar",
-      role: "AI / ML Engineer",
-      focus: "AI Catalog Engine • Vision & NLP • Semantic Search",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80"
-    },
-    {
-      name: "Arnav Goel",
-      role: "Business / Operations",
-      focus: "Market Validation • MSME Partnerships • Growth",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80"
-    }
-  ],
   marketStats: [
     { value: "7.47 Cr+", label: "MSME Enterprises", source: "Economic Survey 2025–26" },
     { value: "31.1%", label: "Share of India's GDP", source: "Economic Survey 2025–26" },

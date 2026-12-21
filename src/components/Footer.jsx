@@ -1,6 +1,5 @@
 import React from 'react';
-import { ShieldCheck, Heart, Scroll } from 'lucide-react';
-import { HACKATHON_INFO } from '../data/mockData';
+import { ShieldCheck } from 'lucide-react';
 
 export default function Footer({ onOpenDeck }) {
   return (
@@ -24,29 +23,29 @@ export default function Footer({ onOpenDeck }) {
           </div>
 
           <div>
-            <h5 className="font-serif font-bold text-[#F5EEDB] text-xs uppercase tracking-wider mb-3">Hack Summit 7.0</h5>
+            <h5 className="font-serif font-bold text-[#F5EEDB] text-xs uppercase tracking-wider mb-3">Platform</h5>
             <ul className="space-y-2 text-xs font-serif">
-              <li><button onClick={onOpenDeck} className="hover:text-[#DDB158]">Archival Pitch Deck</button></li>
-              <li><span className="text-[#6E5D4B]">Track: Open Innovation</span></li>
-              <li><span className="text-[#6E5D4B]">Team: Team Obsidians</span></li>
-              <li><span className="text-[#6E5D4B]">Aaruush '26 • SRM</span></li>
+              <li><button onClick={onOpenDeck} className="hover:text-[#DDB158]">Platform Archival Dossier</button></li>
+              <li><span className="text-[#6E5D4B]">AI Catalog Forge</span></li>
+              <li><span className="text-[#6E5D4B]">Escrow Trade Protection</span></li>
+              <li><span className="text-[#6E5D4B]">Certified Guild Registry</span></li>
             </ul>
           </div>
 
           <div>
-            <h5 className="font-serif font-bold text-[#F5EEDB] text-xs uppercase tracking-wider mb-3">Team Obsidians</h5>
+            <h5 className="font-serif font-bold text-[#F5EEDB] text-xs uppercase tracking-wider mb-3">Heritage Trades</h5>
             <ul className="space-y-1 text-[#C4B394] text-xs font-serif">
-              <li>Arpita Ghatge (Lead)</li>
-              <li>Iha Srivastava (Eng / Design)</li>
-              <li>Akshaya Kumar (AI / ML)</li>
-              <li>Arnav Goel (Business / Ops)</li>
+              <li>Metalcraft & Dhokra</li>
+              <li>Jaipur Blue Pottery</li>
+              <li>Pashmina & Handlooms</li>
+              <li>Woodcraft & Bidriware</li>
             </ul>
           </div>
         </div>
 
         <div className="pt-8 border-t border-[#291F14] flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-[#6E5D4B]">
           <div>
-            © 2026 KARIGAR. Hack Summit 7.0 Submission. All Rights Reserved.
+            © 2026 KARIGAR. All Rights Reserved.
           </div>
           <div className="flex items-center gap-1 font-serif text-[#A8967D]">
             Crafted for the master hands of Bharat • कौशलं बलम्

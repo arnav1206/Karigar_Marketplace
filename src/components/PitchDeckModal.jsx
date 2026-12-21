@@ -8,7 +8,6 @@ import {
   Flame, 
   Hammer 
 } from 'lucide-react';
-import { HACKATHON_INFO } from '../data/mockData';
 
 export default function PitchDeckModal({ isOpen, onClose }) {
   if (!isOpen) return null;
@@ -31,9 +30,9 @@ export default function PitchDeckModal({ isOpen, onClose }) {
             Sovereign AI-powered marketplace for India's 30 Lakh+ skilled professionals
           </p>
           <div className="p-4 parchment-sheet rounded max-w-md mx-auto text-xs space-y-1 font-serif text-[#1A140E]">
-            <div><strong className="font-mono text-[#7C2D16]">Team Name:</strong> Team Obsidians</div>
-            <div><strong className="font-mono text-[#7C2D16]">Team Lead:</strong> Arpita Ghatge</div>
-            <div><strong className="font-mono text-[#7C2D16]">Track:</strong> Open Innovation</div>
+            <div><strong className="font-mono text-[#7C2D16]">Mission:</strong> Digitizing the workshop behind India's hereditary crafts</div>
+            <div><strong className="font-mono text-[#7C2D16]">Coverage:</strong> 18 Traditional PM Vishwakarma Trades</div>
+            <div><strong className="font-mono text-[#7C2D16]">Motto:</strong> Where Ancient Skill Meets Modern Opportunity</div>
           </div>
         </div>
       )
@@ -166,32 +165,6 @@ export default function PitchDeckModal({ isOpen, onClose }) {
           </div>
         </div>
       )
-    },
-    {
-      title: "Team Obsidians",
-      subtitle: "Where Ancient Skill Meets Modern Opportunity",
-      render: () => (
-        <div className="py-4 space-y-6">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-            {HACKATHON_INFO.teamMembers.map((member, i) => (
-              <div key={i} className="p-3 bg-[#19130D] rounded border border-[#382C1E] text-center">
-                <img 
-                  src={member.avatar} 
-                  alt={member.name} 
-                  className="w-12 h-12 rounded-full object-cover mx-auto mb-2 border-2 border-[#C99A45] sepia-[0.2]" 
-                />
-                <div className="font-serif font-bold text-[#F5EEDB] text-xs">{member.name}</div>
-                <div className="text-[11px] text-[#DDB158] font-mono">{member.role}</div>
-                <div className="text-[10px] text-[#8C7A65] font-sans mt-1">{member.focus}</div>
-              </div>
-            ))}
-          </div>
-
-          <div className="text-center font-display text-lg font-black text-[#DDB158] tracking-widest">
-            KARIGAR — WHERE SKILL MEETS OPPORTUNITY.
-          </div>
-        </div>
-      )
     }
   ];
 
@@ -205,7 +178,7 @@ export default function PitchDeckModal({ isOpen, onClose }) {
             <span className="px-2 py-0.5 rounded bg-[#C99A45]/20 text-[#DDB158] text-xs font-mono font-bold">
               Record {currentSlide + 1} of {slides.length}
             </span>
-            <span className="text-xs font-serif text-[#A8967D]">Hack Summit 7.0 Archival Folio</span>
+            <span className="text-xs font-serif text-[#A8967D]">KARIGAR Archival Folio</span>
           </div>
           <button 
             onClick={onClose}

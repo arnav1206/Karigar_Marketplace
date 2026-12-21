@@ -7,7 +7,6 @@ import ArtisanDetailModal from './components/ArtisanDetailModal';
 import CustomCommissionModal from './components/CustomCommissionModal';
 import KarigarDashboard from './components/KarigarDashboard';
 import PitchDeckModal from './components/PitchDeckModal';
-import TeamObsidiansSection from './components/TeamObsidiansSection';
 import Footer from './components/Footer';
 import { PRODUCTS_DATA, ARTISANS_DATA, DEMO_ORDERS } from './data/mockData';
 
@@ -67,8 +66,6 @@ export default function App() {
                 setSearchQuery={setSearchQuery}
               />
             </div>
-
-            <TeamObsidiansSection onOpenDeck={() => setIsDeckOpen(true)} />
           </>
         ) : (
           <KarigarDashboard
